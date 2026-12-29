@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GuzoCheck — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f7f9fb;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --primary: #0d7a4e;
+      --pill-bg: #d1fae5;
+      --pill-text: #064e3b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1117;
+        --card: #131c24;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #263544;
+        --primary: #10b981;
+        --pill-bg: #064e3b;
+        --pill-text: #6ee7b7;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -0.3px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .badge {
+      display: inline-block;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      font-weight: 600;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    button.lang {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .meta { font-size: 13px; color: var(--muted); margin-top: 0; }
+    a { color: var(--primary); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <span class="badge">GuzoCheck · ጉዞቼክ</span>
+        <h1 id="title">Privacy Policy</h1>
+      </div>
+      <button class="lang" id="langBtn" type="button">አማርኛ</button>
+    </header>
+    <p class="meta">Effective date: December 29, 2026 · Package: <code>com.guzocheck.app</code></p>
+
+    <section id="en">
+      <p>
+        GuzoCheck helps minibus drivers verify real incoming Telebirr person-to-person (P2P)
+        payment SMS locally on their own phone during an active trip. Your privacy and your
+        passengers' privacy come first.
+      </p>
+
+      <h2>1. SMS Permissions (RECEIVE_SMS &amp; READ_SMS)</h2>
+      <p>
+        GuzoCheck requests <code>RECEIVE_SMS</code> and <code>READ_SMS</code> solely to verify
+        incoming Telebirr P2P payment confirmation messages from the official sender
+        <strong>127</strong> while a trip is active (or when the driver taps Reload to check the
+        last 5 minutes of sender <strong>127</strong> messages).
+      </p>
+      <ul>
+        <li>Every SMS from any sender other than <strong>127</strong> is discarded immediately in memory and is never read, stored, or shared.</li>
+        <li>Bank-to-Telebirr deposits, outgoing transfers, merchant till notifications, airtime, packages, OTP codes, and promotional SMS are ignored.</li>
+        <li>Full sender phone numbers are masked on-device before saving (for example, <code>2519****1234</code>).</li>
+        <li>No SMS content is ever uploaded to any server or third party.</li>
+      </ul>
+
+      <h2>2. Local Storage Only</h2>
+      <p>
+        Trip records, parsed payment entries (name, masked phone, last 4 digits, amount, timestamp,
+        transaction number, and check status), route notes, and app preferences (theme, language,
+        expected fare, and alert mode) are stored strictly on your device using local SQLite and
+        SharedPreferences.
+      </p>
+
+      <h2>3. Network Usage</h2>
+      <p>
+        Trip verification works 100% offline. When your device is online, the app may perform a
+        read-only request to GitHub (<code>raw.githubusercontent.com/mieraf-one/GuzoCheck/main/app-config.json</code>)
+        solely to check whether a newer or required app update is available. No personal data, SMS
+        content, or trip history is sent in this request.
+      </p>
+
+      <h2>4. Data Sharing &amp; Deletion</h2>
+      <p>
+        GuzoCheck does not sell, rent, or share personal or financial data with advertisers,
+        analytics SDKs, or third parties. You can permanently delete all stored data at any time
+        by clearing the app's storage in Android Settings or uninstalling GuzoCheck.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact:
+        <a href="mailto:mieraf.tadesse.13@gmail.com">mieraf.tadesse.13@gmail.com</a>
+      </p>
+    </section>
+
+    <section id="am" hidden>
+      <p>
+        ጉዞቼክ የሚኒባስ አሽከርካሪዎች በጉዞ ወቅት ከቴሌብር (<strong>127</strong>) የሚመጡ የገቢ ክፍያ SMS
+        መልዕክቶችን 100% በስልካቸው ላይ (ከመስመር ውጭ) እንዲያረጋግጡ የሚያግዝ መተግበሪያ ነው።
+      </p>
+
+      <h2>1. የSMS ፈቃዶች (RECEIVE_SMS እና READ_SMS)</h2>
+      <p>
+        ጉዞቼክ እነዚህን ፈቃዶች የሚጠቀመው ንቁ ጉዞ በሚካሄድበት ጊዜ ከ<strong>127</strong> የሚመጡ የቴሌብር
+        P2P የገቢ ክፍያ ማረጋገጫ መልዕክቶችን ለማንበብ ብቻ ነው።
+      </p>
+      <ul>
+        <li>ከ<strong>127</strong> ውጭ ያሉ ማንኛውም የግል SMS መልዕክቶች ወዲያውኑ ይዘላሉ፤ ፈጽሞ አይቀመጡም ወይም አይጋሩም።</li>
+        <li>የባንክ-ወደ-ቴሌብር፣ የወጪ ዝውውር፣ የፓኬጅ/ኤርታይም፣ የOTP እና የማስታወቂያ መልዕክቶች ይዘላሉ።</li>
+        <li>የላኪው ሙሉ ስልክ ቁጥር ከመቀመጡ በፊት ይሸፈናል (ምሳሌ፡ <code>2519****1234</code>)።</li>
+        <li>ምንም አይነት የSMS መረጃ ወደ ሰርቨር ወይም ሶስተኛ ወገን አይላክም።</li>
+      </ul>
+
+      <h2>2. በስልክዎ ላይ ብቻ የሚቀመጥ መረጃ</h2>
+      <p>
+        የጉዞ ታሪክ፣ የተረጋገጡ ክፍያዎች፣ ማስታወሻዎች እና የመተግበሪያ ምርጫዎች (ገጽታ፣ ቋንቋ፣ የሚጠበቅ ክፍያ)
+        በስልክዎ ውስጥ ብቻ ይቀመጣሉ።
+      </p>
+
+      <h2>3. የኢንተርኔት አጠቃቀም</h2>
+      <p>
+        የክፍያ ማረጋገጫ 100% ከመስመር ውጭ ይሰራል። ኢንተርኔት ሲኖር መተግበሪያው አዲስ ወይም አስገዳጅ የመተግበሪያ
+        ዝማኔ መኖሩን ብቻ ለማረጋገጥ <code>app-config.json</code> ፋይልን ከGitHub ያነባል። ምንም የግል መረጃ ወይም
+        SMS አይላክም።
+      </p>
+
+      <h2>4. መረጃን ስለማጋራት እና ስለማጥፋት</h2>
+      <p>
+        ጉዞቼክ መረጃዎን ለማንም አይሸጥም ወይም አያጋራም። የመተግበሪያውን ማከማቻ በማጽዳት ወይም ጉዞቼክን በማራገፍ
+        ሁሉንም የተቀመጠ መረጃ በቋሚነት ማጥፋት ይችላሉ።
+      </p>
+
+      <h2>5. ያግኙን</h2>
+      <p>
+        ማንኛውም ጥያቄ ካለዎት፡
+        <a href="mailto:mieraf.tadesse.13@gmail.com">mieraf.tadesse.13@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('langBtn');
+      var en = document.getElementById('en');
+      var am = document.getElementById('am');
+      var title = document.getElementById('title');
+      var isAm = false;
+      btn.addEventListener('click', function () {
+        isAm = !isAm;
+        en.hidden = isAm;
+        am.hidden = !isAm;
+        title.textContent = isAm ? 'የግላዊነት ፖሊሲ' : 'Privacy Policy';
+        btn.textContent = isAm ? 'English' : 'አማርኛ';
+      });
+    })();
+  </script>
+</body>
+</html>
